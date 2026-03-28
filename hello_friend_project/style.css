@@ -1,0 +1,36 @@
+
+@font-face {
+    font-family: 'MrRobot';
+    src: url('caminho/para/MR-ROBOT.ttf') format('truetype');
+}
+
+.logo {
+    font-family: 'MrRobot', sans-serif;
+    color: #ff0000; /* Vermelho característico */
+    text-transform: uppercase;
+}
+
+#fontMrRobot {
+    font-family: 'MrRobot';
+    font-size: 50px;
+    text-align: center;
+    color: #ff0000;
+}
+
+#navegacao {
+    color: white;
+    text-align: center;
+
+}
+
+#textoprincipal {
+    color: white;
+    text-align: center;
+    margin: auto;
+    border: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+}
